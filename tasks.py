@@ -105,6 +105,7 @@ def inserts_order_and_collect_receipt():
         
         page.click("text=ORDER ANOTHER ROBOT")
         accept_the_cookies()
+        """provv"""
 
 
 def submit_order_with_retry(max_retries=5):
